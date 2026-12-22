@@ -1,0 +1,24 @@
+{
+  "name": "tunneltest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds bugs that web apps only show on real, unreliable mobile networks.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "shop": "node src/demo-shop/main.ts",
+    "demo": "node src/demo.ts",
+    "experiment": "node src/experiment.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}

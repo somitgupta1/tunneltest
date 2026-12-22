@@ -1,0 +1,11 @@
+{
+  "name": "synthetic-tunnel",
+  "synthetic": true,
+  "description": "Made-up trace: good 4G, a 3 second dropout, weak signal, then recovery. Not a real recording.",
+  "segments": [
+    { "durationMs": 5000, "connected": true, "rttMs": 60, "downKbps": 12000, "upKbps": 4000 },
+    { "durationMs": 3000, "connected": false },
+    { "durationMs": 3000, "connected": true, "rttMs": 150, "downKbps": 1500, "upKbps": 500 },
+    { "durationMs": 5000, "connected": true, "rttMs": 60, "downKbps": 12000, "upKbps": 4000 }
+  ]
+}

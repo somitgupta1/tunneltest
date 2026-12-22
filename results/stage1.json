@@ -1,0 +1,863 @@
+{
+  "finishedAt": "2026-12-22T12:27:19.312Z",
+  "trace": {
+    "name": "synthetic-tunnel",
+    "synthetic": true
+  },
+  "browser": "msedge 159.0.4402.72",
+  "passed": true,
+  "summary": [
+    {
+      "variant": "buggy",
+      "moment": "no dropout",
+      "runs": 20,
+      "repeated": 0,
+      "duplicated": 0,
+      "crashed": 0,
+      "orderCounts": {
+        "1": 20
+      },
+      "passed": true
+    },
+    {
+      "variant": "buggy",
+      "moment": "before-send",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 20,
+      "crashed": 0,
+      "orderCounts": {
+        "2": 9,
+        "3": 11
+      },
+      "passed": true
+    },
+    {
+      "variant": "buggy",
+      "moment": "in-flight",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 20,
+      "crashed": 0,
+      "orderCounts": {
+        "2": 8,
+        "3": 12
+      },
+      "passed": true
+    },
+    {
+      "variant": "buggy",
+      "moment": "before-reply",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 20,
+      "crashed": 0,
+      "orderCounts": {
+        "2": 9,
+        "3": 11
+      },
+      "passed": true
+    },
+    {
+      "variant": "fixed",
+      "moment": "no dropout",
+      "runs": 20,
+      "repeated": 0,
+      "duplicated": 0,
+      "crashed": 0,
+      "orderCounts": {
+        "1": 20
+      },
+      "passed": true
+    },
+    {
+      "variant": "fixed",
+      "moment": "before-send",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 0,
+      "crashed": 0,
+      "orderCounts": {
+        "1": 20
+      },
+      "passed": true
+    },
+    {
+      "variant": "fixed",
+      "moment": "in-flight",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 0,
+      "crashed": 0,
+      "orderCounts": {
+        "1": 20
+      },
+      "passed": true
+    },
+    {
+      "variant": "fixed",
+      "moment": "before-reply",
+      "runs": 20,
+      "repeated": 20,
+      "duplicated": 0,
+      "crashed": 0,
+      "orderCounts": {
+        "1": 20
+      },
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "examples": [
+    {
+      "variant": "buggy",
+      "moment": null,
+      "orders": 1,
+      "requestsReceived": 1,
+      "taps": 1,
+      "finalMessage": "Order #1 placed.",
+      "events": [
+        {
+          "atMs": 1147,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1179,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1181,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1216,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1423,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1453,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1454,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1487,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1558,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1589,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1804,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 1850,
+          "connection": 1,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "buggy",
+      "moment": "before-send",
+      "orders": 2,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #2 placed.",
+      "events": [
+        {
+          "atMs": 1080,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1111,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1112,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1149,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1398,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1433,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1434,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1469,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1565,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1565,
+          "connection": 1,
+          "what": "DROPOUT STARTS (before-send)"
+        },
+        {
+          "atMs": 2569,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4668,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 4723,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5202,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5294,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5499,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5594,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "buggy",
+      "moment": "in-flight",
+      "orders": 2,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #2 placed.",
+      "events": [
+        {
+          "atMs": 1072,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1106,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1107,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1149,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1396,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1433,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1434,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1469,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1556,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1588,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1588,
+          "connection": 1,
+          "what": "DROPOUT STARTS (in-flight)"
+        },
+        {
+          "atMs": 1804,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 2569,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4682,
+          "connection": 1,
+          "what": "reply arrives too late; browser already gave up"
+        },
+        {
+          "atMs": 4745,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5199,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5294,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5499,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5593,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "buggy",
+      "moment": "before-reply",
+      "orders": 2,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #2 placed.",
+      "events": [
+        {
+          "atMs": 1089,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1120,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1121,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1155,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1409,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1444,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1444,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1481,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1556,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1588,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1803,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 1803,
+          "connection": 1,
+          "what": "DROPOUT STARTS (before-reply)"
+        },
+        {
+          "atMs": 2569,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4903,
+          "connection": 1,
+          "what": "reply arrives too late; browser already gave up"
+        },
+        {
+          "atMs": 4965,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5200,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5294,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5499,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5593,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "fixed",
+      "moment": null,
+      "orders": 1,
+      "requestsReceived": 1,
+      "taps": 1,
+      "finalMessage": "Order #1 placed.",
+      "events": [
+        {
+          "atMs": 1105,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1148,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1150,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1190,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1419,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1451,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1452,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1484,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1545,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1584,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1788,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 1834,
+          "connection": 1,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "fixed",
+      "moment": "before-send",
+      "orders": 1,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #1 placed.",
+      "events": [
+        {
+          "atMs": 1110,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1149,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1150,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1190,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1419,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1451,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1452,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1484,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1556,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1556,
+          "connection": 1,
+          "what": "DROPOUT STARTS (before-send)"
+        },
+        {
+          "atMs": 2569,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4652,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 4716,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5202,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5295,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5296,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5389,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "fixed",
+      "moment": "in-flight",
+      "orders": 1,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #1 placed.",
+      "events": [
+        {
+          "atMs": 1120,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1154,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1157,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1190,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1420,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1452,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1453,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1484,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1552,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1586,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1586,
+          "connection": 1,
+          "what": "DROPOUT STARTS (in-flight)"
+        },
+        {
+          "atMs": 1788,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 2569,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4682,
+          "connection": 1,
+          "what": "reply arrives too late; browser already gave up"
+        },
+        {
+          "atMs": 4745,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5202,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5295,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5296,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5389,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    },
+    {
+      "variant": "fixed",
+      "moment": "before-reply",
+      "orders": 1,
+      "requestsReceived": 2,
+      "taps": 3,
+      "finalMessage": "Order #1 placed.",
+      "events": [
+        {
+          "atMs": 1130,
+          "connection": 1,
+          "what": "browser sends GET /"
+        },
+        {
+          "atMs": 1164,
+          "connection": 1,
+          "what": "server receives GET /"
+        },
+        {
+          "atMs": 1166,
+          "connection": 1,
+          "what": "server replies to GET /"
+        },
+        {
+          "atMs": 1198,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1422,
+          "connection": 1,
+          "what": "browser sends GET /favicon.ico"
+        },
+        {
+          "atMs": 1453,
+          "connection": 1,
+          "what": "server receives GET /favicon.ico"
+        },
+        {
+          "atMs": 1453,
+          "connection": 1,
+          "what": "server replies to GET /favicon.ico"
+        },
+        {
+          "atMs": 1486,
+          "connection": 1,
+          "what": "browser receives the reply"
+        },
+        {
+          "atMs": 1544,
+          "connection": 1,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 1584,
+          "connection": 1,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 1788,
+          "connection": 1,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 1788,
+          "connection": 1,
+          "what": "DROPOUT STARTS (before-reply)"
+        },
+        {
+          "atMs": 2551,
+          "connection": 1,
+          "what": "browser gives up on POST /api/orders"
+        },
+        {
+          "atMs": 4887,
+          "connection": 1,
+          "what": "reply arrives too late; browser already gave up"
+        },
+        {
+          "atMs": 4949,
+          "connection": 2,
+          "what": "browser gave up before the connection opened; request never sent"
+        },
+        {
+          "atMs": 5201,
+          "connection": 3,
+          "what": "browser sends POST /api/orders"
+        },
+        {
+          "atMs": 5294,
+          "connection": 3,
+          "what": "server receives POST /api/orders"
+        },
+        {
+          "atMs": 5296,
+          "connection": 3,
+          "what": "server replies to POST /api/orders"
+        },
+        {
+          "atMs": 5389,
+          "connection": 3,
+          "what": "browser receives the reply"
+        }
+      ]
+    }
+  ]
+}
